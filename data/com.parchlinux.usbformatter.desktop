@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Parch USB Formatter
+GenericName=USB Formatter
+Comment=Format USB drives and memory cards
+Exec=parch-usb-formatter
+Icon=com.parchlinux.usbformatter
+Terminal=false
+Categories=GNOME;GTK;System;Utility;
+StartupNotify=true
+DBusActivatable=false
+X-Parch-Project=true
